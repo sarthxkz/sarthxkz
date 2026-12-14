@@ -1,0 +1,26 @@
+{
+  "username": "sarthxkz",
+  "name": "Sarthak Kumar",
+  "accent": "#d7ff3c",
+  "roles": ["CSE student @ SRMIST", "full-stack developer", "AI enthusiast"],
+  "chips": ["@sarthxkz", "Chennai, India"],
+  "headlines": [
+    "I turn ideas into production-ready apps.",
+    "Next.js, React, TypeScript, Node.js and AI.",
+    "Exploring AI agents, RAG and LLM-powered apps."
+  ],
+  "about": "Computer Science student at SRM Institute of Science and Technology, Kattankulathur. I build full-stack and AI-powered software that solves real problems: from a CLI that checks your code's architecture to a live 3D globe of Earth-observation data.",
+  "now": "building DepTrace and learning cybersecurity.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/sarthakkkkumar", "url": "https://www.linkedin.com/in/sarthakkkkumar"},
+    {"kind": "website", "label": "Portfolio", "handle": "sarthxkz.in", "url": "https://sarthxkz.in"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "DepTrace", "description": "CLI that maps TS/JS dependency graphs, finds cycles and enforces architecture rules.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "POLARIS", "description": "Live Earth-observation data (quakes, fires, satellites, aircraft) on a 3D globe.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "VYBE", "description": "Private Android social app: friends map, photo sharing and end-to-end encrypted chat.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "dpr-lens", "description": "Evidence-linked review of highway DPRs: an LLM extracts, rules check, an officer decides.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["ts", "js", "py", "cpp", "react", "nextjs", "nodejs", "tailwind", "fastapi", "postgres", "mongodb", "docker"]
+}
